@@ -1,0 +1,549 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    
+        <script>
+            L_NO_TOUCH = false;
+            L_DISABLE_3D = false;
+        </script>
+    
+    <style>html, body {width: 100%;height: 100%;margin: 0;padding: 0;}</style>
+    <style>#map {position:absolute;top:0;bottom:0;right:0;left:0;}</style>
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.6.0/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-1.12.4.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.2.0/js/bootstrap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.6.0/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.2.0/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.2.0/css/bootstrap-theme.min.css"/>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.6.3/css/font-awesome.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_f24b476021556aa7173852832abbd202 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+            </style>
+        
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.1.0/leaflet.markercluster.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.1.0/MarkerCluster.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.1.0/MarkerCluster.Default.css"/>
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_f24b476021556aa7173852832abbd202" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_f24b476021556aa7173852832abbd202 = L.map(
+                "map_f24b476021556aa7173852832abbd202",
+                {
+                    center: [40.73, -73.98],
+                    crs: L.CRS.EPSG3857,
+                    zoom: 13,
+                    zoomControl: true,
+                    preferCanvas: false,
+                }
+            );
+            L.control.scale().addTo(map_f24b476021556aa7173852832abbd202);
+
+            
+
+        
+    
+            var tile_layer_dd9766151991166f5cec028a4b7ea616 = L.tileLayer(
+                "https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {"attribution": "Data by \u0026copy; \u003ca href=\"http://openstreetmap.org\"\u003eOpenStreetMap\u003c/a\u003e, under \u003ca href=\"http://www.openstreetmap.org/copyright\"\u003eODbL\u003c/a\u003e.", "detectRetina": false, "maxNativeZoom": 18, "maxZoom": 18, "minZoom": 0, "noWrap": false, "opacity": 1, "subdomains": "abc", "tms": false}
+            ).addTo(map_f24b476021556aa7173852832abbd202);
+        
+    
+            var marker_cluster_49025cc724a228125524df4cef8cdb94 = L.markerClusterGroup(
+                {}
+            );
+            map_f24b476021556aa7173852832abbd202.addLayer(marker_cluster_49025cc724a228125524df4cef8cdb94);
+        
+    
+            var marker_d5a66c4f9ce406eaae8c348a6cdaf501 = L.marker(
+                [40.7271, -73.9921],
+                {}
+            ).addTo(marker_cluster_49025cc724a228125524df4cef8cdb94);
+        
+    
+            var icon_9b6b7912e2ac9a9807f9774d91d51405 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "glass", "iconColor": "white", "markerColor": "blue", "prefix": "fa"}
+            );
+            marker_d5a66c4f9ce406eaae8c348a6cdaf501.setIcon(icon_9b6b7912e2ac9a9807f9774d91d51405);
+        
+    
+        var popup_2e09d4dc30e773b7d43be59355c31fad = L.popup({"maxWidth": 300});
+
+        
+            var html_242de34426f607cc6cefcdc8123546e5 = $(`<div id="html_242de34426f607cc6cefcdc8123546e5" style="width: 100.0%; height: 100.0%;"><b>Temple Bar</b><br>Type: Speakeasy<br>Neighborhood: NoHo<br>Vibe: Espresso martinis, upscale dates</div>`)[0];
+            popup_2e09d4dc30e773b7d43be59355c31fad.setContent(html_242de34426f607cc6cefcdc8123546e5);
+        
+
+        marker_d5a66c4f9ce406eaae8c348a6cdaf501.bindPopup(popup_2e09d4dc30e773b7d43be59355c31fad)
+        ;
+
+        
+    
+    
+            marker_d5a66c4f9ce406eaae8c348a6cdaf501.bindTooltip(
+                `<div>
+                     Temple Bar
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_3c118573633d33686b198d912c8feb52 = L.marker(
+                [40.7252, -74.0036],
+                {}
+            ).addTo(marker_cluster_49025cc724a228125524df4cef8cdb94);
+        
+    
+            var icon_20b86a42d56fd37153013e45c93c0fc7 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "glass", "iconColor": "white", "markerColor": "blue", "prefix": "fa"}
+            );
+            marker_3c118573633d33686b198d912c8feb52.setIcon(icon_20b86a42d56fd37153013e45c93c0fc7);
+        
+    
+        var popup_54cbc9eb83dbdd15ddad43a00745255e = L.popup({"maxWidth": 300});
+
+        
+            var html_745d9bc2308419b36a7a9dd35f469540 = $(`<div id="html_745d9bc2308419b36a7a9dd35f469540" style="width: 100.0%; height: 100.0%;"><b>Maison Close</b><br>Type: Cocktail Lounge<br>Neighborhood: SoHo<br>Vibe: Sexy date spot, viral on TikTok</div>`)[0];
+            popup_54cbc9eb83dbdd15ddad43a00745255e.setContent(html_745d9bc2308419b36a7a9dd35f469540);
+        
+
+        marker_3c118573633d33686b198d912c8feb52.bindPopup(popup_54cbc9eb83dbdd15ddad43a00745255e)
+        ;
+
+        
+    
+    
+            marker_3c118573633d33686b198d912c8feb52.bindTooltip(
+                `<div>
+                     Maison Close
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_bb4968e1f18511ed8298d569fa842bbb = L.marker(
+                [40.7612, -73.9816],
+                {}
+            ).addTo(marker_cluster_49025cc724a228125524df4cef8cdb94);
+        
+    
+            var icon_7cd5163b9bb9e6eff4d8549a47f9155a = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "glass", "iconColor": "white", "markerColor": "blue", "prefix": "fa"}
+            );
+            marker_bb4968e1f18511ed8298d569fa842bbb.setIcon(icon_7cd5163b9bb9e6eff4d8549a47f9155a);
+        
+    
+        var popup_7b0667b037e5523a3664c859a4d04828 = L.popup({"maxWidth": 300});
+
+        
+            var html_d6d11e49fb8cb04041759466284c286a = $(`<div id="html_d6d11e49fb8cb04041759466284c286a" style="width: 100.0%; height: 100.0%;"><b>Pebble Bar</b><br>Type: Cocktail Lounge<br>Neighborhood: Midtown<br>Vibe: Creative crowd, four floors</div>`)[0];
+            popup_7b0667b037e5523a3664c859a4d04828.setContent(html_d6d11e49fb8cb04041759466284c286a);
+        
+
+        marker_bb4968e1f18511ed8298d569fa842bbb.bindPopup(popup_7b0667b037e5523a3664c859a4d04828)
+        ;
+
+        
+    
+    
+            marker_bb4968e1f18511ed8298d569fa842bbb.bindTooltip(
+                `<div>
+                     Pebble Bar
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_ea19d06abe12e1f934905da15904a09d = L.marker(
+                [40.7618, -73.9872],
+                {}
+            ).addTo(marker_cluster_49025cc724a228125524df4cef8cdb94);
+        
+    
+            var icon_a3655e0e1e68925297018074d080d329 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "glass", "iconColor": "white", "markerColor": "blue", "prefix": "fa"}
+            );
+            marker_ea19d06abe12e1f934905da15904a09d.setIcon(icon_a3655e0e1e68925297018074d080d329);
+        
+    
+        var popup_861e52cf8fc92d037f160482cb9943f1 = L.popup({"maxWidth": 300});
+
+        
+            var html_fb17466aaca91c5df53390e4ca7fc0c8 = $(`<div id="html_fb17466aaca91c5df53390e4ca7fc0c8" style="width: 100.0%; height: 100.0%;"><b>Miss Nellie’s</b><br>Type: Speakeasy<br>Neighborhood: Hell’s Kitchen<br>Vibe: Theatrical cocktails, secret location</div>`)[0];
+            popup_861e52cf8fc92d037f160482cb9943f1.setContent(html_fb17466aaca91c5df53390e4ca7fc0c8);
+        
+
+        marker_ea19d06abe12e1f934905da15904a09d.bindPopup(popup_861e52cf8fc92d037f160482cb9943f1)
+        ;
+
+        
+    
+    
+            marker_ea19d06abe12e1f934905da15904a09d.bindTooltip(
+                `<div>
+                     Miss Nellie’s
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_78435c73d176686f4550fd476f849693 = L.marker(
+                [40.7191, -73.9874],
+                {}
+            ).addTo(marker_cluster_49025cc724a228125524df4cef8cdb94);
+        
+    
+            var icon_c65ee9c8f41c3ed16c0b2a5f91bd0b6c = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "glass", "iconColor": "white", "markerColor": "blue", "prefix": "fa"}
+            );
+            marker_78435c73d176686f4550fd476f849693.setIcon(icon_c65ee9c8f41c3ed16c0b2a5f91bd0b6c);
+        
+    
+        var popup_7effc0cfeea07861e112389b9a8a15eb = L.popup({"maxWidth": 300});
+
+        
+            var html_0ea4ccddc5b4ba00dbb8593f58b63d49 = $(`<div id="html_0ea4ccddc5b4ba00dbb8593f58b63d49" style="width: 100.0%; height: 100.0%;"><b>Ray’s Bar</b><br>Type: Trendy Dive<br>Neighborhood: LES<br>Vibe: Western-themed dive, celeb hotspot</div>`)[0];
+            popup_7effc0cfeea07861e112389b9a8a15eb.setContent(html_0ea4ccddc5b4ba00dbb8593f58b63d49);
+        
+
+        marker_78435c73d176686f4550fd476f849693.bindPopup(popup_7effc0cfeea07861e112389b9a8a15eb)
+        ;
+
+        
+    
+    
+            marker_78435c73d176686f4550fd476f849693.bindTooltip(
+                `<div>
+                     Ray’s Bar
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_38a66e3b1d38d511450d72c0c30f1bca = L.marker(
+                [40.7282, -73.9896],
+                {}
+            ).addTo(marker_cluster_49025cc724a228125524df4cef8cdb94);
+        
+    
+            var icon_1da6b9afbe882c5d5ae94df7480e5501 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "glass", "iconColor": "white", "markerColor": "blue", "prefix": "fa"}
+            );
+            marker_38a66e3b1d38d511450d72c0c30f1bca.setIcon(icon_1da6b9afbe882c5d5ae94df7480e5501);
+        
+    
+        var popup_7c447bd003787525f5594bb47289fb24 = L.popup({"maxWidth": 300});
+
+        
+            var html_98d9de9c15ac6a251bba678c5b9a47f1 = $(`<div id="html_98d9de9c15ac6a251bba678c5b9a47f1" style="width: 100.0%; height: 100.0%;"><b>McSorley's Old Ale House</b><br>Type: Historic Pub<br>Neighborhood: East Village<br>Vibe: Oldest NYC pub, ale only</div>`)[0];
+            popup_7c447bd003787525f5594bb47289fb24.setContent(html_98d9de9c15ac6a251bba678c5b9a47f1);
+        
+
+        marker_38a66e3b1d38d511450d72c0c30f1bca.bindPopup(popup_7c447bd003787525f5594bb47289fb24)
+        ;
+
+        
+    
+    
+            marker_38a66e3b1d38d511450d72c0c30f1bca.bindTooltip(
+                `<div>
+                     McSorley's Old Ale House
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_3fc45283a7cd058f5750fa1303b7ccfe = L.marker(
+                [40.7032, -74.0119],
+                {}
+            ).addTo(marker_cluster_49025cc724a228125524df4cef8cdb94);
+        
+    
+            var icon_412bbc05480687d7c19d2710b2f436b8 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "glass", "iconColor": "white", "markerColor": "blue", "prefix": "fa"}
+            );
+            marker_3fc45283a7cd058f5750fa1303b7ccfe.setIcon(icon_412bbc05480687d7c19d2710b2f436b8);
+        
+    
+        var popup_315c6b18de8e0a7e40951396846bfb09 = L.popup({"maxWidth": 300});
+
+        
+            var html_57eecaa34c8a1d78cf11b474ec9e5fcd = $(`<div id="html_57eecaa34c8a1d78cf11b474ec9e5fcd" style="width: 100.0%; height: 100.0%;"><b>Fraunces Tavern</b><br>Type: Historic Tavern<br>Neighborhood: FiDi<br>Vibe: Colonial-era vibes, whiskey heavy</div>`)[0];
+            popup_315c6b18de8e0a7e40951396846bfb09.setContent(html_57eecaa34c8a1d78cf11b474ec9e5fcd);
+        
+
+        marker_3fc45283a7cd058f5750fa1303b7ccfe.bindPopup(popup_315c6b18de8e0a7e40951396846bfb09)
+        ;
+
+        
+    
+    
+            marker_3fc45283a7cd058f5750fa1303b7ccfe.bindTooltip(
+                `<div>
+                     Fraunces Tavern
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_35781702ba40eb36df38c05f9412476d = L.marker(
+                [40.7793, -73.9559],
+                {}
+            ).addTo(marker_cluster_49025cc724a228125524df4cef8cdb94);
+        
+    
+            var icon_95ca94d4c04241f8e0732dd7dadc8532 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "glass", "iconColor": "white", "markerColor": "blue", "prefix": "fa"}
+            );
+            marker_35781702ba40eb36df38c05f9412476d.setIcon(icon_95ca94d4c04241f8e0732dd7dadc8532);
+        
+    
+        var popup_920d52e15dac205bd7fe4408a63e757f = L.popup({"maxWidth": 300});
+
+        
+            var html_8a333fa07733b27f40545f10f7e4f5f0 = $(`<div id="html_8a333fa07733b27f40545f10f7e4f5f0" style="width: 100.0%; height: 100.0%;"><b>Amélie Wine Bar</b><br>Type: Wine Bar<br>Neighborhood: UES<br>Vibe: First date favorite, lively crowd</div>`)[0];
+            popup_920d52e15dac205bd7fe4408a63e757f.setContent(html_8a333fa07733b27f40545f10f7e4f5f0);
+        
+
+        marker_35781702ba40eb36df38c05f9412476d.bindPopup(popup_920d52e15dac205bd7fe4408a63e757f)
+        ;
+
+        
+    
+    
+            marker_35781702ba40eb36df38c05f9412476d.bindTooltip(
+                `<div>
+                     Amélie Wine Bar
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_1f5019b91561a212b61eadad19c1decf = L.marker(
+                [40.721, -73.9868],
+                {}
+            ).addTo(marker_cluster_49025cc724a228125524df4cef8cdb94);
+        
+    
+            var icon_8d72f7e54c6c9ef8de8c5ae075245b39 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "glass", "iconColor": "white", "markerColor": "blue", "prefix": "fa"}
+            );
+            marker_1f5019b91561a212b61eadad19c1decf.setIcon(icon_8d72f7e54c6c9ef8de8c5ae075245b39);
+        
+    
+        var popup_4ec3850bcd6316f944e4b7dc2bd9e66d = L.popup({"maxWidth": 300});
+
+        
+            var html_a520159d2710e22b0cdab2e429ed0fb3 = $(`<div id="html_a520159d2710e22b0cdab2e429ed0fb3" style="width: 100.0%; height: 100.0%;"><b>Babysips</b><br>Type: Natural Wine Bar<br>Neighborhood: LES<br>Vibe: TikTok wine darling, cozy + cool</div>`)[0];
+            popup_4ec3850bcd6316f944e4b7dc2bd9e66d.setContent(html_a520159d2710e22b0cdab2e429ed0fb3);
+        
+
+        marker_1f5019b91561a212b61eadad19c1decf.bindPopup(popup_4ec3850bcd6316f944e4b7dc2bd9e66d)
+        ;
+
+        
+    
+    
+            marker_1f5019b91561a212b61eadad19c1decf.bindTooltip(
+                `<div>
+                     Babysips
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_7c1b9f4a279b0741ad4c19a37f3e40d2 = L.marker(
+                [40.744, -73.9876],
+                {}
+            ).addTo(marker_cluster_49025cc724a228125524df4cef8cdb94);
+        
+    
+            var icon_f06fb875d02f95cd655cc13b9305bfbf = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "glass", "iconColor": "white", "markerColor": "blue", "prefix": "fa"}
+            );
+            marker_7c1b9f4a279b0741ad4c19a37f3e40d2.setIcon(icon_f06fb875d02f95cd655cc13b9305bfbf);
+        
+    
+        var popup_0c7bb35b7338de6a9c3c287195453e2b = L.popup({"maxWidth": 300});
+
+        
+            var html_7d5927a456cea5f73025273ecdba45aa = $(`<div id="html_7d5927a456cea5f73025273ecdba45aa" style="width: 100.0%; height: 100.0%;"><b>230 Fifth Rooftop</b><br>Type: Rooftop Bar<br>Neighborhood: Flatiron<br>Vibe: Iconic skyline views</div>`)[0];
+            popup_0c7bb35b7338de6a9c3c287195453e2b.setContent(html_7d5927a456cea5f73025273ecdba45aa);
+        
+
+        marker_7c1b9f4a279b0741ad4c19a37f3e40d2.bindPopup(popup_0c7bb35b7338de6a9c3c287195453e2b)
+        ;
+
+        
+    
+    
+            marker_7c1b9f4a279b0741ad4c19a37f3e40d2.bindTooltip(
+                `<div>
+                     230 Fifth Rooftop
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_63e46f1a2405a20603109eaf83700af0 = L.marker(
+                [40.7262, -73.9817],
+                {}
+            ).addTo(marker_cluster_49025cc724a228125524df4cef8cdb94);
+        
+    
+            var icon_593dfea5743aec2fae9d599bf8ba8eff = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "glass", "iconColor": "white", "markerColor": "blue", "prefix": "fa"}
+            );
+            marker_63e46f1a2405a20603109eaf83700af0.setIcon(icon_593dfea5743aec2fae9d599bf8ba8eff);
+        
+    
+        var popup_b466bb487aba94d00c3827c00f523a3e = L.popup({"maxWidth": 300});
+
+        
+            var html_57ba29fe350658025c3dd05baf31ba96 = $(`<div id="html_57ba29fe350658025c3dd05baf31ba96" style="width: 100.0%; height: 100.0%;"><b>The Ready Rooftop</b><br>Type: Rooftop Bar<br>Neighborhood: East Village<br>Vibe: Games + group fun</div>`)[0];
+            popup_b466bb487aba94d00c3827c00f523a3e.setContent(html_57ba29fe350658025c3dd05baf31ba96);
+        
+
+        marker_63e46f1a2405a20603109eaf83700af0.bindPopup(popup_b466bb487aba94d00c3827c00f523a3e)
+        ;
+
+        
+    
+    
+            marker_63e46f1a2405a20603109eaf83700af0.bindTooltip(
+                `<div>
+                     The Ready Rooftop
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_811ad2292771ef5fc9d9b57f2da86a73 = L.marker(
+                [40.7171, -73.9916],
+                {}
+            ).addTo(marker_cluster_49025cc724a228125524df4cef8cdb94);
+        
+    
+            var icon_4491059e6f9c9d6e910bbc92f5daa4ba = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "glass", "iconColor": "white", "markerColor": "blue", "prefix": "fa"}
+            );
+            marker_811ad2292771ef5fc9d9b57f2da86a73.setIcon(icon_4491059e6f9c9d6e910bbc92f5daa4ba);
+        
+    
+        var popup_cb82e5ef096944de53c13d8b2df34def = L.popup({"maxWidth": 300});
+
+        
+            var html_60f0423016e461f2693c2a53b996c2bf = $(`<div id="html_60f0423016e461f2693c2a53b996c2bf" style="width: 100.0%; height: 100.0%;"><b>Attaboy</b><br>Type: Speakeasy<br>Neighborhood: LES<br>Vibe: Intimate and reservation-free</div>`)[0];
+            popup_cb82e5ef096944de53c13d8b2df34def.setContent(html_60f0423016e461f2693c2a53b996c2bf);
+        
+
+        marker_811ad2292771ef5fc9d9b57f2da86a73.bindPopup(popup_cb82e5ef096944de53c13d8b2df34def)
+        ;
+
+        
+    
+    
+            marker_811ad2292771ef5fc9d9b57f2da86a73.bindTooltip(
+                `<div>
+                     Attaboy
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_b36d504e2ca1463322b927b716eaae28 = L.marker(
+                [40.729, -73.9844],
+                {}
+            ).addTo(marker_cluster_49025cc724a228125524df4cef8cdb94);
+        
+    
+            var icon_b563971b03963500cb3bb639d0361b4a = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "glass", "iconColor": "white", "markerColor": "blue", "prefix": "fa"}
+            );
+            marker_b36d504e2ca1463322b927b716eaae28.setIcon(icon_b563971b03963500cb3bb639d0361b4a);
+        
+    
+        var popup_c75938744a0b80c5ccbf10afd29ab0d2 = L.popup({"maxWidth": 300});
+
+        
+            var html_8a6ed27f572051f7bb51944a150494d5 = $(`<div id="html_8a6ed27f572051f7bb51944a150494d5" style="width: 100.0%; height: 100.0%;"><b>Please Don’t Tell (PDT)</b><br>Type: Speakeasy<br>Neighborhood: East Village<br>Vibe: Hidden behind hot dogs</div>`)[0];
+            popup_c75938744a0b80c5ccbf10afd29ab0d2.setContent(html_8a6ed27f572051f7bb51944a150494d5);
+        
+
+        marker_b36d504e2ca1463322b927b716eaae28.bindPopup(popup_c75938744a0b80c5ccbf10afd29ab0d2)
+        ;
+
+        
+    
+    
+            marker_b36d504e2ca1463322b927b716eaae28.bindTooltip(
+                `<div>
+                     Please Don’t Tell (PDT)
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var poly_line_57e29e88b3aa3432c1361543e663a690 = L.polyline(
+                [[40.7171, -73.9916], [40.729, -73.9844], [40.7271, -73.9921], [40.7618, -73.9872]],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "orange", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.7, "smoothFactor": 1.0, "stroke": true, "weight": 5}
+            ).addTo(map_f24b476021556aa7173852832abbd202);
+        
+    
+            poly_line_57e29e88b3aa3432c1361543e663a690.bindTooltip(
+                `<div>
+                     Speakeasy Crawl
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var poly_line_e823a7d7ccf32fc0d06a643e2d6219a1 = L.polyline(
+                [[40.744, -73.9876], [40.7262, -73.9817], [40.7612, -73.9816]],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "blue", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.7, "smoothFactor": 1.0, "stroke": true, "weight": 5}
+            ).addTo(map_f24b476021556aa7173852832abbd202);
+        
+    
+            poly_line_e823a7d7ccf32fc0d06a643e2d6219a1.bindTooltip(
+                `<div>
+                     Rooftop Crawl
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var poly_line_820846669ca45a4aef11ec9c1e25ad38 = L.polyline(
+                [[40.7282, -73.9896], [40.7032, -74.0119]],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "green", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.7, "smoothFactor": 1.0, "stroke": true, "weight": 5}
+            ).addTo(map_f24b476021556aa7173852832abbd202);
+        
+    
+            poly_line_820846669ca45a4aef11ec9c1e25ad38.bindTooltip(
+                `<div>
+                     Historic Crawl
+                 </div>`,
+                {"sticky": true}
+            );
+        
+</script>
+</html>
